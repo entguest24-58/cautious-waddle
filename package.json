@@ -1,0 +1,14 @@
+{
+  "name": "cautious-waddle",
+  "version": "0.1.0",
+  "description": "Store API: accounts, admin-managed catalog and inventory, carts, and cash-on-delivery orders",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.js\""
+  }
+}
